@@ -24,27 +24,27 @@ HandymanConfig.json is a dedicated Handyman settings file.
   <td> 2 </td><td> isScoreFileRead </td><td> bool </td><td> false </td>
   <td> Read HandymanScore.txt or not. <br>
   It is for recovery in case of some failure. <br>
-  **true:** Start from the continuation of the score file. <br>
-  **false:** Normal mode. </td>
+  <strong>true:</strong> Start from the continuation of the score file. <br>
+  <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
   <td> 3 </td><td> isGraspableObjects<br>PositionRandom </td><td> bool </td><td> false </td>
-  <td> **true:** The positions of graspable objects are decided randomly when executed. <br>
+  <td> <strong>true:</strong> The positions of graspable objects are decided randomly when executed. <br>
   And outputs EnvironmentInfoXX.json. <br>
-  **false:** The positions of graspable objects are decided using EnvironmentInfoXX.json. <br>
+  <strong>false:</strong> The positions of graspable objects are decided using EnvironmentInfoXX.json. <br>
   And doesn't output EnvironmentInfoXX.json. </td>
 </tr>
 <tr>
   <td> 4 </td><td> isAlwaysGoNext </td><td> bool </td><td> false </td>
   <td> It is for debugging. <br>
-  **true:** Even if it failed, it goes to the next step. <br>
-  **false:** Normal mode. </td>
+  <strong>true:</strong> Even if it failed, it goes to the next step. <br>
+  <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
   <td> 5 </td><td> playbackType </td><td> int </td><td> 1 </td>
   <td> Playback mode <br>
-  **1:** Record motions of scene objects. <br>
-  **2:** Play the recorded motions. It is debug mode. </td>
+  <strong>1:</strong> Record motions of scene objects. <br>
+  <strong>2:</strong> Play the recorded motions. It is debug mode. </td>
 </tr>
 </table>
 
