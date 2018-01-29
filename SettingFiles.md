@@ -1,0 +1,88 @@
+# Settings Files
+
+A list of the settings file is as follows:
+1. SIGVerseConfig / Handyman / HandymanConfig.json
+1. SIGVerseConfig / Handyman / HandymanScore.txt
+1. SIGVerseConfig / Handyman / EnvironmentInfoXX.json
+1. SIGVerseConfig / Handyman / PlaybackXX.dat
+
+
+## HandymanConfig.json
+
+HandymanConfig.json is a dedicated Handyman settings file.
+
+<table>
+<tr><th> No </th><th> Name </th><th> Type </th><th> Example </th><th> Description </th></tr>
+<tr>
+  <td> 1 </td><td> maxNumberOfTrials </td><td> int </td><td> 15 </td>
+  <td> Max number of the trials </td>
+</tr>
+<tr>
+  <td> 2 </td><td> isScoreFileRead </td><td> bool </td><td> false </td>
+  <td> Read HandymanScore.txt or not. <br>
+  It is for recovery in case of some failure. <br>
+  **true:** Start from the continuation of the score file. <br>
+  **false:** Normal mode. </td>
+</tr>
+<tr>
+  <td> 3 </td><td> isGraspableObjects<br>PositionRandom </td><td> bool </td><td> false </td>
+  <td> **true:** The positions of graspable objects are decided randomly when executed. <br>
+  And outputs EnvironmentInfoXX.json. <br>
+  **false:** The positions of graspable objects are decided using EnvironmentInfoXX.json. <br>
+  And doesn't output EnvironmentInfoXX.json. </td>
+</tr>
+<tr>
+  <td> 4 </td><td> isAlwaysGoNext </td><td> bool </td><td> false </td>
+  <td> It is for debugging. <br>
+  **true:** Even if it failed, it goes to the next step. <br>
+  **false:** Normal mode. </td>
+</tr>
+<tr>
+  <td> 5 </td><td> playbackType </td><td> int </td><td> 1 </td>
+  <td> Playback mode <br>
+  **1:** Record motions of scene objects. <br>
+  **2:** Play the recorded motions. It is debug mode. </td>
+</tr>
+</table>
+
+
+## HandymanScore.txt
+
+Handymancore.txt is a file recording the score output by the Handyman program.  
+This file records the score for the first task on the first line and the score for the second task on the second line.
+
+An example of the HandymanScore.txt is as follows.
+
+```
+70
+100
+60
+20
+```
+
+The HandymanScore.txt file is fundamentally output to record the score, but a file already including scores can be used to start the next competitive task if isScoreFileUsed is **true** in HandymanConfig.json.
+
+
+## EnvironmentInfoXX.json
+
+EnvironmentInfoXX.json is a file recording information about relocatable objects output by the Handyman program.  
+The names of objects to grasp as well as the position and orientation of the graspable objects and other information are saved in the JSON format.  
+**XX** in the file name is the attempt number of the task. EnvironmentInfo01.json would be the name of the file for the first attempt of a task.  
+
+If isGraspableObjectsPositionRandom is **true** in HandymanConfig.json, the position and orientation of graspable objects is determined randomly on execution and output as this file.
+
+If isGraspableObjectsPositionRandom is **false**, the existing EnvironmentInfoXX.json file is used to arrange graspable objects.
+
+
+## PlaybackXX.dat
+
+PlaybackXX.dat is the file recording the movement of objects during the competitive task output by the Handyman program.  
+This is a time-series data file that primarily records the position and orientation of objects that can be moved (robot, graspable objects, non-kinematic objects, etc.).  
+This file is used to replay and confirm the movements of the robot that have been recorded.
+
+**XX** in the file name is the attempt number of the task. Playback01.dat would be the name of the file for the first attempt of a task.
+
+This file is output if playbackType in HandymanConfig.json is **1**.
+
+If playbackType is **2** in HandymanConfig.json, the program loads Playback**00**.dat to play back the robot and movement of the objects in the scene that have been recorded.  
+Therefore, if you would like to replay attempt 12 of a task, rename Playback12.dat in which the information has been recorded as Playback00.dat to use that file for playback.
