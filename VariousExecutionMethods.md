@@ -20,4 +20,4 @@ This section describes how to easily play back the movements of the robot for la
 If HandymanConfig.json is executed with playbackType as **1**, the operational information during the challenge is exported to PlaybackXX.dat.
 
 Thereafter, load the operational information from Playback**00**.dat and play back the movements by setting playbackType to **2** in HandymanConfig.json and executing the program.  
-Make sure the number for the file to load is "00" for playback. The file name needs to be changed to �g00�h because the number of the attempt is used when recording the operation. Only one file can be used for playback each time the program starts.
+Make sure the number for the file to load is "00" for playback. The file name needs to be changed to "00" because the number of the attempt is used when recording the operation. Only one file can be used for playback each time the program starts.
