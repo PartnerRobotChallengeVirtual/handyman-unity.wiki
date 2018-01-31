@@ -1,5 +1,3 @@
-# Settings Files
-
 A list of the settings file is as follows:
 1. SIGVerseConfig / Handyman / HandymanConfig.json
 1. SIGVerseConfig / Handyman / HandymanScore.txt
@@ -10,7 +8,7 @@ For configuration files of SIGVerse please refer to following website.
 https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/SettingFiles
 
 
-## HandymanConfig.json
+# HandymanConfig.json
 
 HandymanConfig.json is a dedicated Handyman settings file.
 
@@ -49,7 +47,7 @@ HandymanConfig.json is a dedicated Handyman settings file.
 </table>
 
 
-## HandymanScore.txt
+# HandymanScore.txt
 
 Handymancore.txt is a file recording the score output by the Handyman program.  
 This file records the score for the first task on the first line and the score for the second task on the second line.
@@ -66,7 +64,7 @@ An example of the HandymanScore.txt is as follows.
 The HandymanScore.txt file is fundamentally output to record the score, but a file already including scores can be used to start the next competitive task if isScoreFileUsed is **true** in HandymanConfig.json.
 
 
-## EnvironmentInfoXX.json
+# EnvironmentInfoXX.json
 
 EnvironmentInfoXX.json is a file recording information about relocatable objects output by the Handyman program.  
 The names of objects to grasp as well as the position and orientation of the graspable objects and other information are saved in the JSON format.  
@@ -77,7 +75,7 @@ If isGraspableObjectsPositionRandom is **true** in HandymanConfig.json, the posi
 If isGraspableObjectsPositionRandom is **false**, the existing EnvironmentInfoXX.json file is used to arrange graspable objects.
 
 
-## PlaybackXX.dat
+# PlaybackXX.dat
 
 PlaybackXX.dat is the file recording the movement of objects during the competitive task output by the Handyman program.  
 This is a time-series data file that primarily records the position and orientation of objects that can be moved (robot, graspable objects, non-kinematic objects, etc.).  
