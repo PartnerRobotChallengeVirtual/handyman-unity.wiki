@@ -1,6 +1,6 @@
 Welcome to the handyman-unity wiki! :bowtie:
 
-![home](wiki/images/handyman-home.jpg)
+![System](https://github.com/PartnerRobotChallengeVirtual/handyman-unity/wiki/images/handyman-system.jpg)
 
 
 ### Overview of the Handyman

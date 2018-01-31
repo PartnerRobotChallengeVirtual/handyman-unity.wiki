@@ -4,7 +4,7 @@ The system overview of the Handyman is described below.
 
 The system configuration for this competitive challenge is outlined below.
 
-![home](wiki/images/handyman-home.jpg)
+![System](https://github.com/PartnerRobotChallengeVirtual/handyman-unity/wiki/images/handyman-system.jpg)
 
 
 The Windows computer runs the Handyman program. The Handyman program has been created in Unity.  
