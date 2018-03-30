@@ -21,7 +21,9 @@ The Handyman program distributes JointState, TF, sensor information, and other R
 # Flow
 
 The flow of the competitive challenge is outlined below.
-1. The avatar generates a statement (task) to initialize the position and direction of the robot and object to grasp.
+1. Launch the robot controller, the SIGVerse rosbridge, etc on Ubuntu side.
+1. Launch the Handyman program on Windows side.
+1. Initialize the position and direction of the robot and object to grasp.
 1. The avatar sends the **“Are_you_ready?”** message to the robot.
 1. The robot sends the **“I_am_ready”** message to the avatar.
 1. The avatar sends **the statement (task)** that is generated to the robot.
