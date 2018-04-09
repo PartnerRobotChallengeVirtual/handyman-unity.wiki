@@ -17,6 +17,3 @@ This menu closes by pressing the [NO] button.
 
 1. Overhead view  
 The overhead view displays the room from a top view.
-
-### Sample Movie
-[![Sample Movie](https://img.youtube.com/vi/b1xvpc7Bo4I/0.jpg)](https://www.youtube.com/watch?v=b1xvpc7Bo4I)
