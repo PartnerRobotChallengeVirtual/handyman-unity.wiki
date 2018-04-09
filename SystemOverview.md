@@ -26,7 +26,8 @@ The flow of the competitive challenge is outlined below.
 1. Initialize the position and direction of the robot and object to grasp.
 1. The avatar sends the **“Are_you_ready?”** message to the robot.
 1. The robot sends the **“I_am_ready”** message to the avatar.
-1. The avatar sends **the statement (task)** that is generated to the robot.
+1. The avatar sends **the statement (task)** that is generated to the robot.  
+(e.g.: Go to the XXXX, grasp the YYYY and bring it here.)
 1. The robot moves to the room for instruction.
 1. The robot sends the **“Room_reached”** message to the avatar.
 1. The avatar checks the first statement.  
@@ -59,3 +60,13 @@ Users press the Give Up button on the screen to have the avatar send the **“Ta
 ---                                                                                  ---
 ---    Additional situations would be added in which grasping targets do not exist.  ---
 ```
+
+# Notes
+
+## Destination of Grasped Objects
+
+Basically put the grasped object on a desk or the like.  
+However, if the destination is a person, move the arm so that the center of the grasped object is
+within the sphere of the following image.
+
+![System](https://github.com/PartnerRobotChallengeVirtual/handyman-unity/wiki/images/destination-sphere-of-human-avatar.jpg)
