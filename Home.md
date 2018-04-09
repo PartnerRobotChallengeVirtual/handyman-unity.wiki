@@ -13,4 +13,4 @@ Welcome to the handyman-unity wiki! :bowtie:
 - [Screen](Screen)
 - [ROS Message](https://github.com/PartnerRobotChallengeVirtual/handyman-ros/wiki/RosMessage) (Jump to another wiki page)
 - [Setting Files](SettingFiles)
-- [Various Execution Methods](VariousExecutionMethods)
+- [Advanced Execution Procedures](AdvancedExecutionProcedures)
