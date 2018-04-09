@@ -65,7 +65,7 @@ Users press the Give Up button on the screen to have the avatar send the **“Ta
 
 ## Destination of Grasped Objects
 
-Basically put the grasped object on a desk or the like.  
+Basically please put the grasped object on a desk or the like.  
 However, if the destination is a person, move the arm so that the center of the grasped object is
 within the sphere of the following image.
 
