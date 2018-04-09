@@ -49,7 +49,7 @@ HandymanConfig.json is a dedicated Handyman settings file.
 
 # HandymanScore.txt
 
-Handymancore.txt is a file recording the score output by the Handyman program.  
+HandymanScore.txt is a file recording the score output by the Handyman program.  
 This file records the score for the first task on the first line and the score for the second task on the second line.
 
 An example of the HandymanScore.txt is as follows.
