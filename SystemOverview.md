@@ -34,6 +34,9 @@ And **“Environment”** message is sent at the same time.
 1. The avatar checks the first statement.  
 If successful, points are awarded and the challenge moves on to the next task.  
 If unsuccessful, the task ends.
+1. The robot looks for the object.  
+If could find the target, try to grasp the object.  
+If could not find, sends the **“Does_not_exist”**. message to the avatar
 1. The robot grasps the object.
 1. The robot sends the **“Object_grasped”** message to the avatar.
 1. The avatar checks the second statement.  
