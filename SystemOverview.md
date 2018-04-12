@@ -37,6 +37,8 @@ If unsuccessful, the task ends.
 1. The robot looks for the object.  
 If could find the target, try to grasp the object.  
 If could not find the target, sends the **“Does_not_exist”** message to the avatar.
+    1. If successful, points are awarded and the challenge moves on to the next task.  
+    1. If unsuccessful, the task ends.
 1. The robot grasps the object.
 1. The robot sends the **“Object_grasped”** message to the avatar.
 1. The avatar checks the second statement.  
