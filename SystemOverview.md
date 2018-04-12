@@ -60,13 +60,7 @@ The avatar sends the **“Task_failed”** message to the robot to indicate the 
 - If users would like to withdraw from the task:  
 Users press the Give Up button on the screen to have the avatar send the **“Task_failed”** message to the robot and indicate the task was unsuccessful.
 
-```diff
----  Note:                                                                           ---
----    The method to switch rooms will be announced later.                           ---
----    Avatar will send an environment ID to robot at first.                         ---
----                                                                                  ---
----    Additional situations would be added in which grasping targets do not exist.  ---
-```
+
 
 # Notes
 
