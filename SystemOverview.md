@@ -37,7 +37,8 @@ If unsuccessful, the task ends.
 1. The robot looks for the object.  
 If could find the target, try to grasp the object.  
 If could not find the target, sends the **“Does_not_exist”** message to the avatar.
-    1. If the indication is correct, points are awarded and the avatar sends **“Corrected_instruction”** message to the robot and please looks for the new object.  
+    1. If the indication is correct, points are awarded and the avatar sends **“Corrected_instruction”** message to the robot.   
+So the robot looks for the new object again.  
     1. If the indication is not correct, the task ends.
 1. The robot grasps the object.
 1. The robot sends the **“Object_grasped”** message to the avatar.
