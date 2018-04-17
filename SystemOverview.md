@@ -57,8 +57,7 @@ The avatar sends a **“Task_succeeded”** (successful task) or **“Task_faile
 The avatar sends the **“Mission_complete”** message to the robot to end the competitive challenge when participants have no attempts left.
 - If the time limit has passed:  
 The avatar sends the **“Task_failed”** message to the robot to indicate the task was unsuccessful.
-- If users would like to withdraw from the task:  
-Users press the Give Up button on the screen to have the avatar send the **“Task_failed”** message to the robot and indicate the task was unsuccessful.
+- The robot can send “GiveUp” message if it is impossible to achieve the task. In that case, the task is aborted and **“Task_failed”** message is sent then go to the next session.
 
 
 
