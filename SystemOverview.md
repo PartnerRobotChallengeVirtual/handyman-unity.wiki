@@ -46,7 +46,7 @@ So the robot looks for the new object again.
 If successful, points are awarded and the challenge moves on to the next task.  
 If unsuccessful, the task ends.
 1. The robot carries out the instruction after grasping.
-1. The robot returns to the position of the avatar once all of the instructions are completed successfully.
+1. ~~The robot returns to the position of the avatar once all of the instructions are completed successfully.~~
 1. The robot sends the **“Task_finished”** message to the avatar.
 1. The avatar checks the position of the robot.   
 If successful, points are awarded. The task ends.
