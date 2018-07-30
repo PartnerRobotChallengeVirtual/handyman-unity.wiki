@@ -82,7 +82,7 @@ The items in the file are as follows.
 
 |No | Item                  | Description  | 
 |:-:| --------------------- | ------------ | 
-| 1 | taskMessage           | Instruction  | 
+| 1 | taskMessage           | Instruction message | 
 | 2 | correctedTaskMessage  | Corrected instruction to use when a mistake is pointed out | 
 | 3 | environmentName       | Environment name | 
 | 4 | isEnvironmentNameSent | Send the environment name or not | 
