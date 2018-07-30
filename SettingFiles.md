@@ -78,6 +78,19 @@ If isGraspableObjectsPositionRandom is **true** in HandymanConfig.json, the posi
 
 If isGraspableObjectsPositionRandom is **false**, the existing EnvironmentInfoXX.json file is used to arrange graspable objects.
 
+The items in the file are as follows.
+
+|No | Item                  | Description  | 
+|:-:| --------------------- | ------------ | 
+| 1 | taskMessage           | Instruction  | 
+| 2 | correctedTaskMessage  | Corrected instruction to use when a mistake is pointed out | 
+| 3 | environmentName       | Environment name | 
+| 4 | isEnvironmentNameSent | Send the environment name or not | 
+| 5 | graspingTargetName    | Target object name | 
+| 6 | destinationName       | Destination object name | 
+| 7 | graspablesPositions   | Position of the graspable objects | 
+| 8 | destinationsPositions | Position of the destinations | 
+
 
 # PlaybackXX.dat
 
