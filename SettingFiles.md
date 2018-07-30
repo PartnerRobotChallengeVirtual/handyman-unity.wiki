@@ -85,7 +85,7 @@ The items in the file are as follows.
 | 1 | taskMessage           | Instruction message | 
 | 2 | correctedTaskMessage  | Corrected instruction to use when a mistake is pointed out | 
 | 3 | environmentName       | Environment name | 
-| 4 | isEnvironmentNameSent | Send the environment name or not | 
+| 4 | isEnvironmentNameSent | Send the environment name or send "unknown" | 
 | 5 | graspingTargetName    | Target object name | 
 | 6 | destinationName       | Destination object name | 
 | 7 | graspablesPositions   | Position of the graspable objects | 
