@@ -15,31 +15,35 @@ HandymanConfig.json is a dedicated Handyman settings file.
 <table>
 <tr><th> No </th><th> Name </th><th> Type </th><th> Example </th><th> Description </th></tr>
 <tr>
-  <td> 1 </td><td> maxNumberOfTrials </td><td> int </td><td> 15 </td>
+  <td> 1 </td><td> sessionTimeLimit </td><td> int </td><td> 600 </td>
+  <td> Time limit of each session </td>
+</tr>
+<tr>
+  <td> 2 </td><td> maxNumberOfTrials </td><td> int </td><td> 15 </td>
   <td> Max number of the trials </td>
 </tr>
 <tr>
-  <td> 2 </td><td> isScoreFileRead </td><td> bool </td><td> false </td>
+  <td> 3 </td><td> isScoreFileRead </td><td> bool </td><td> false </td>
   <td> Read HandymanScore.txt or not. <br>
   It is for recovery in case of some failure. <br>
   <strong>true:</strong> Start from the continuation of the score file. <br>
   <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
-  <td> 3 </td><td> isGraspableObjects<br>PositionRandom </td><td> bool </td><td> false </td>
+  <td> 4 </td><td> isGraspableObjects<br>PositionRandom </td><td> bool </td><td> false </td>
   <td> <strong>true:</strong> The positions of graspable objects are decided randomly when executed. <br>
   And outputs EnvironmentInfoXX.json. <br>
   <strong>false:</strong> The positions of graspable objects are decided using EnvironmentInfoXX.json. <br>
   And doesn't output EnvironmentInfoXX.json. </td>
 </tr>
 <tr>
-  <td> 4 </td><td> isAlwaysGoNext </td><td> bool </td><td> false </td>
+  <td> 5 </td><td> isAlwaysGoNext </td><td> bool </td><td> false </td>
   <td> It is for debugging. <br>
   <strong>true:</strong> Even if it failed, it goes to the next step. <br>
   <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
-  <td> 5 </td><td> playbackType </td><td> int </td><td> 1 </td>
+  <td> 6 </td><td> playbackType </td><td> int </td><td> 1 </td>
   <td> Playback mode <br>
   <strong>1:</strong> Record motions of scene objects. <br>
   <strong>2:</strong> Play the recorded motions. It is debug mode. </td>
