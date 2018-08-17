@@ -33,6 +33,7 @@ HandymanConfig.json is a dedicated Handyman settings file.
   <td> 4 </td><td> isGraspableObjects<br>PositionRandom </td><td> bool </td><td> false </td>
   <td> <strong>true:</strong> The positions of graspable objects are decided randomly when executed. <br>
   And outputs EnvironmentInfoXX.json. <br>
+  (Then you need to manually correct the task message in EnvironmentInfoXX.json properly.)<br>
   <strong>false:</strong> The positions of graspable objects are decided using EnvironmentInfoXX.json. <br>
   And doesn't output EnvironmentInfoXX.json. </td>
 </tr>
@@ -74,7 +75,8 @@ EnvironmentInfoXX.json is a file recording information about relocatable objects
 The names of objects to grasp as well as the position and orientation of the graspable objects and other information are saved in the JSON format.  
 **XX** in the file name is the attempt number of the task. EnvironmentInfo01.json would be the name of the file for the first attempt of a task.  
 
-If isGraspableObjectsPositionRandom is **true** in HandymanConfig.json, the position and orientation of graspable objects is determined randomly on execution and output as this file.
+If isGraspableObjectsPositionRandom is **true** in HandymanConfig.json, the position and orientation of graspable objects is determined randomly on execution and output as this file.  
+(Then you need to manually correct the task message properly.)
 
 If isGraspableObjectsPositionRandom is **false**, the existing EnvironmentInfoXX.json file is used to arrange graspable objects.
 
