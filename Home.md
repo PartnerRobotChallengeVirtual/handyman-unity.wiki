@@ -1,6 +1,6 @@
 Welcome to the handyman-unity wiki! :bowtie:
 
-[![System]](https://github.com/PartnerRobotChallengeVirtual/handyman-unity/wiki/images/handyman-system.jpg)
+![System](https://github.com/PartnerRobotChallengeVirtual/handyman-unity/wiki/images/handyman-system.jpg)
 
 [![Sample Movie](https://img.youtube.com/vi/b1xvpc7Bo4I/0.jpg)](https://www.youtube.com/watch?v=b1xvpc7Bo4I)
 
