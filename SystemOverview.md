@@ -68,4 +68,4 @@ Basically please put the grasped object on a desk or the like.
 However, if the destination is a person, move the arm so that the center of the grasped object is
 within the sphere of the following image.
 
-![System](https://github.com/PartnerRobotChallengeVirtual/handyman-unity/wiki/images/destination-sphere-of-human-avatar.jpg)
+![destinationSphere](https://github.com/PartnerRobotChallengeVirtual/handyman-unity/wiki/images/destination-sphere-of-human-avatar.jpg)
