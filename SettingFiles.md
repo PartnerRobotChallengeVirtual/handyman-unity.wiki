@@ -46,9 +46,8 @@ HandymanConfig.json is a dedicated Handyman settings file.
 <tr>
   <td> 6 </td><td> playbackType </td><td> int </td><td> 1 </td>
   <td> Playback mode <br>
-  <strong>0:</strong> Do nothing <br>
   <strong>1:</strong> Record motions of scene objects. <br>
-  <strong>2:</strong> Play the recorded motions. </td>
+  <strong>2:</strong> Play the recorded motions. It is debug mode.</td>
 </tr>
 </table>
 
