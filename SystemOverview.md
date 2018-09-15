@@ -18,9 +18,9 @@ The robot controller sends ROS messages such as Twist and JointTrajectory to the
 The Handyman program distributes JointState, TF, sensor information, and other ROS messages at a regular interval to the Robot Controller.
 
 
-# Flow
+# Flow of the competition
 
-The flow of the competitive challenge is outlined below.
+The flow of the competition is outlined below.
 1. Launch the robot controller, the SIGVerse rosbridge, etc on Ubuntu side.
 1. Launch the Handyman program on Windows side.
 1. Initialize the position and direction of the robot and object to grasp.
@@ -35,23 +35,23 @@ And **“Environment”** message is sent at the same time.
 If successful, points are awarded and the challenge moves on to the next task.  
 If unsuccessful, the task ends.
 1. The robot looks for the object.  
-If could find the target, try to grasp the object.  
-If could not find the target, sends the **“Does_not_exist”** message to the avatar.
-    1. If the indication is correct, points are awarded and the avatar sends **“Corrected_instruction”** message to the robot.   
-So the robot looks for the new object again.  
-    1. If the indication is not correct, the task ends.
+If the robot can find the target object, the robot should progress to grasp the object.  
+If the robot cannot find the target object and judges that the object does not exist, the robot should send the **“Does_not_exist”** message to the avatar.
+    1. If the indication is correct, a score is added and the avatar sends **“Corrected_instruction”** message to the robot.   
+The robot then should look for the new object.  
+    1. If the indication is not correct, the task will end.
 1. The robot grasps the object.
 1. The robot sends the **“Object_grasped”** message to the avatar.
-1. The avatar checks the second statement.  
-If successful, points are awarded and the challenge moves on to the next task.  
-If unsuccessful, the task ends.
+1. The avatar checks whether the grasped object is correct.  
+If it is successful, a score is added.  
+If it is failed, the task will end and the session goes to the next.
 1. The robot carries out the instruction after grasping.
 1. The robot sends the **“Task_finished”** message to the avatar.
-1. The avatar checks the position of the robot.   
-If successful, points are awarded. The task ends.
+1. The avatar checks the achievement condition of the target behavior.   
+If it is successful, a score is added and the session goes to the next.
 
 
-- If the task ends (successfully or unsuccessfully):  
+- If the task ends (successfully or failed): 
 The avatar sends a **“Task_succeeded”** (successful task) or **“Task_failed”** (unsuccessful task) message to the robot to start the next task when participants still have attempts left.  
 The avatar sends the **“Mission_complete”** message to the robot to end the competitive challenge when participants have no attempts left.
 - If the time limit has passed:  
